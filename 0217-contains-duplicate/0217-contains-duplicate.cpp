@@ -3,12 +3,10 @@ public:
     bool containsDuplicate(vector<int>& nums) {
         unordered_map<int,int>freq;
         for(int i:nums){
-            freq[i]++;
-        }
-        for(auto p:freq){
-            if(p.second>1){
+            if(freq[x]>0){
                 return true;
             }
+            freq[i]++;
         }
     return false;
     }
