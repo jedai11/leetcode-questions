@@ -26,11 +26,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0169-majority-element](https://github.com/jedai11/leetcode-questions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/jedai11/leetcode-questions/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/jedai11/leetcode-questions/tree/main/0242-valid-anagram/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/jedai11/leetcode-questions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/jedai11/leetcode-questions/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/jedai11/leetcode-questions/tree/main/0242-valid-anagram/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -67,4 +69,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/jedai11/leetcode-questions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0242-valid-anagram](https://github.com/jedai11/leetcode-questions/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
