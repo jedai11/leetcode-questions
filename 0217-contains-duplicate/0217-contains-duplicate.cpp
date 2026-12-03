@@ -5,7 +5,7 @@ public:
         for(int i:nums){
             freq[i]++;
         }
-        for(auto &p:freq){
+        for(auto p:freq){
             if(p.second>1){
                 return true;
             }
