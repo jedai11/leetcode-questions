@@ -12,18 +12,14 @@
 class Solution {
 public:
     int minDepth(TreeNode* root) {
-        if(root==NULL){
-            return 0;
-        }
-        int leftht=minDepth(root->left);
-        int rightht=minDepth(root->right);
-        if(root->left == NULL){
-            return rightht + 1;
-        }
+        if(root == NULL) return 0;
 
-        if(root->right == NULL){
-            return leftht + 1;
-        }
-        return min(leftht,rightht)+1;
+        int l = minDepth(root->left);
+        int r = minDepth(root->right);
+
+        if(l == 0 || r == 0)
+            return l + r + 1;
+
+        return min(l, r) + 1;
     }
 };
